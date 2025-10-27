@@ -1,8 +1,8 @@
 # chartmuseum/auth
 
-[![GitHub Actions status](https://github.com/chartmuseum/auth/workflows/build/badge.svg)](https://github.com/chartmuseum/auth/actions?query=workflow%3Abuild)
-[![Go Report Card](https://goreportcard.com/badge/github.com/chartmuseum/auth)](https://goreportcard.com/report/github.com/chartmuseum/auth)
-[![GoDoc](https://godoc.org/github.com/chartmuseum/auth?status.svg)](https://godoc.org/github.com/chartmuseum/auth)
+[![GitHub Actions status](https://github.com/jwc-kta/chartmuseum-auth/workflows/build/badge.svg)](https://github.com/jwc-kta/chartmuseum-auth/actions?query=workflow%3Abuild)
+[![Go Report Card](https://goreportcard.com/badge/github.com/jwc-kta/chartmuseum-auth)](https://goreportcard.com/report/github.com/jwc-kta/chartmuseum-auth)
+[![GoDoc](https://godoc.org/github.com/jwc-kta/chartmuseum-auth?status.svg)](https://godoc.org/github.com/jwc-kta/chartmuseum-auth)
 
 Go library for generating [ChartMuseum](https://github.com/helm/chartmuseum) JWT Tokens, authorizing HTTP requests, etc.
 
@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"time"
 
-	cmAuth "github.com/chartmuseum/auth"
+	cmAuth "github.com/jwc-kta/chartmuseum-auth"
 )
 
 func main() {
@@ -109,7 +109,7 @@ import (
 	"fmt"
 	"os"
 
-	cmAuth "github.com/chartmuseum/auth"
+	cmAuth "github.com/jwc-kta/chartmuseum-auth"
 
 	"github.com/golang-jwt/jwt"
 )
@@ -154,7 +154,7 @@ import (
 	"fmt"
 	"os"
 
-	cmAuth "github.com/chartmuseum/auth"
+	cmAuth "github.com/jwc-kta/chartmuseum-auth"
 )
 
 func main() {
