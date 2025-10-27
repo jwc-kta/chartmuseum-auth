@@ -1,4 +1,4 @@
-module github.com/chartmuseum/auth
+module github.com/jwc-kta/chartmuseum-auth
 
 go 1.25
 

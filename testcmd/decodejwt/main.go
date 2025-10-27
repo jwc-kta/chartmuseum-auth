@@ -21,7 +21,7 @@ import (
 	"fmt"
 	"os"
 
-	cmAuth "github.com/chartmuseum/auth"
+	cmAuth "github.com/jwc-kta/chartmuseum-auth"
 
 	"github.com/golang-jwt/jwt/v4"
 )
